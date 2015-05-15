@@ -1,3 +1,4 @@
 - [Home](home)
 - **Stubs**
  - [Requirements](requirements)
+ - [Gantt Chart](gantt-chart)
