@@ -5,3 +5,4 @@
  - [Requirements](requirements)
  - [Gantt Chart](gantt-chart)
  - [GUI](gui)
+ - [Modules](modules)
