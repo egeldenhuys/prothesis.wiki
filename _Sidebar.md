@@ -1,3 +1,3 @@
 - [Home](home)
-- Stubs
+- **Stubs**
  - [Requirements](requirements)
