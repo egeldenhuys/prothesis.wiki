@@ -3,4 +3,5 @@ Time Log
 
 | Date       | Start | End   | Description          |
 | ---------- | ----- | ----- | -------------------- |
-| 2015-05-15 | 17:30 | xx:xx | Create stubs on wiki |
+| 2015-05-15 | 17:30 | 17:52 | Create stubs on wiki |
+|            | 17:52 |       | Upload original GUI  |
