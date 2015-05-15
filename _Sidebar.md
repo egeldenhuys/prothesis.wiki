@@ -1,4 +1,6 @@
 - [Home](home)
+- [Journal](journal)
+- [Time Log](time-log)
 - **Stubs**
  - [Requirements](requirements)
  - [Gantt Chart](gantt-chart)
