@@ -8,7 +8,8 @@ Journal
 ----
 
 # 2015-05-16
-- Uploading original GUI
+- Upload [Original GUI](https://github.com/egeldenhuys/prothesis/wiki/Original-GUI)
+- Release original application as [v0.0.0](https://github.com/egeldenhuys/prothesis/releases/tag/v0.0.0)
 
 # 2015-05-15
 - Create documentation stubs on wiki.
