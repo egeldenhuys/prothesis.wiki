@@ -1,11 +1,14 @@
 Journal
 =======
 
-**2015-05**
-- [16](#2015-05-16)
-- [15](#2015-05-15)
-
-----
+# 2015-05-17
+- Add Issues
+- Little documentation progress
+- Classes and Objects prototypes
+- Found it very difficult and frustrating jumping straight into prototypes
+without a clear understanding of how the structure should look like.
+ - TODO: Create the structure based on the GUI.
+ - What information do we need to store in order to load the GUI to previous state? 
 
 # 2015-05-16
 - Upload [Original GUI](https://github.com/egeldenhuys/prothesis/wiki/Original-GUI)
