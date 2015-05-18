@@ -3,6 +3,7 @@ Time Log
 
 | Date       | Start | End   | Duration | Description          |
 | ---------- | ----- | ----- | -------- | -------------------- |
+| 2015-05-18 | 14:07 | 14:37 | 0:28 | Modules doc |
 | 2015-05-17 | 14:02 | 16:12 | 2:07 | Issues. Some documentation. Classes and Objects prototypes  |
 | 2015-05-16 | 22:30 | 23:30 | 1:00 | Release v0.0.0 - Original. Upload original GUI |
 | 2015-05-15 | 17:30 | 17:52 | 0:22 | Create stubs on wiki |
