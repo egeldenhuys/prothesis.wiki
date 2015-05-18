@@ -1,6 +1,9 @@
 Journal
 =======
 
+# 2015-05-18
+- Add Class properties and functions to [Modules](modules).
+
 # 2015-05-17
 - Add Issues
 - Little documentation progress
