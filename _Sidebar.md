@@ -1,9 +1,10 @@
 - [Home](home)
 - [Journal](journal)
 - [Time Log](time-log)
-- [Original GUI](original-gui)
+- **Documentation**
+ - [Original GUI](original-gui)
+ - [Modules](modules)
 - **Stubs**
  - [Requirements](requirements)
  - [Gantt Chart](gantt-chart)
  - [GUI](gui)
- - [Modules](modules)
