@@ -4,6 +4,7 @@
 - **Documentation**
  - [Original GUI](original-gui)
  - [Modules](modules)
+ - [Algorithms](algorithms)
 - **Stubs**
  - [Requirements](requirements)
  - [Gantt Chart](gantt-chart)
