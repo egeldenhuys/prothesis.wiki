@@ -3,6 +3,7 @@ Journal
 
 # 2015-05-18
 - Add Class properties and functions to [Modules](modules).
+- Create prototype showing how to add and remove strings from a vector. See [commit](https://github.com/egeldenhuys/prothesis/blob/21b4695f6dd5d32ef2f85f04799cbf38bce24bcb/prototypes/classes.cpp)
 
 # 2015-05-17
 - Add Issues
