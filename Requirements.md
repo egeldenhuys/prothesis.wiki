@@ -17,3 +17,16 @@ This document will list the required features of the Prothesis Program.
 - Will be written in **C++** as it can be more easily executed on different operating systems
 - GUI will be created using Qt as it it cross platform
 - Should support Windows, Linux Mint, Mac
+- Should use native libraries. I.e. not require the user to install additional libraries
+
+## Data Storage 
+- Data will be stored in a file in the current directory. The application will be deployed on a USB so this will be the most practical way.
+- Plain text to allow easier debugging.
+- If the USB becomes unavailable it will notify the user to put it back in or save to the roaming folder, or a folder of their choice.
+- File can be backed up by the user (we will teach them this file is important!)
+- File can be easily viewed without the program
+- File can be transferred to another USB.
+
+## Save and Load data
+- Will check the data being loaded for errors
+
