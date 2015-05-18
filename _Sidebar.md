@@ -5,7 +5,7 @@
  - [Original GUI](original-gui)
  - [Modules](modules)
  - [Algorithms](algorithms)
-- **Stubs**
  - [Requirements](requirements)
+- **Stubs**
  - [Gantt Chart](gantt-chart)
  - [GUI](gui)
