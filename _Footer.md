@@ -1,1 +1,2 @@
-[Home](https://github.com/egeldenhuys/prothesis/wiki)
+- [Home](https://github.com/egeldenhuys/prothesis/wiki)
+- [Issues](https://github.com/egeldenhuys/prothesis/issues)
