@@ -3,6 +3,7 @@ Journal
 
 # 2015-05-19
 - Create the User Data class
+- Docs
 
 # 2015-05-18
 - Add Class properties and functions to [Modules](modules).
