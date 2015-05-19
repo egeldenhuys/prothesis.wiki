@@ -2,7 +2,7 @@ Journal
 =======
 
 # 2015-05-19
-- Start creating the modules.
+- Create the User Data class
 
 # 2015-05-18
 - Add Class properties and functions to [Modules](modules).
