@@ -27,6 +27,14 @@ This document will list the required features of the Prothesis Program.
 - File can be easily viewed without the program
 - File can be transferred to another USB.
 
+## Development Approach
+
+- Define - What needs to be achieved/solved.
+- Plan - How will it be done
+- Build - Implement the created solution
+- Test - Test the solution and fix bugs
+- Review - Can it be improved?
+
 ## Save and Load data
 - Will check the data being loaded for errors
 
