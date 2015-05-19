@@ -3,6 +3,7 @@ Time Log
 
 | Date       | Start | End   | Duration | Description          |
 | ---------- | ----- | ----- | -------- | -------------------- |
+| 2015-05-19 | 16:12 |
 | 2015-05-18 | 16:13 | 17:31 | 1:17 | Classes Prototype |
 | 2015-05-18 | 14:07 | 14:55 | 0:48 | Modules doc. Docs.|
 | 2015-05-17 | 14:02 | 16:12 | 2:07 | Issues. Some documentation. Classes and Objects prototypes  |
