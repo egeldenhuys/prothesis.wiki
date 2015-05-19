@@ -38,3 +38,13 @@ This document will list the required features of the Prothesis Program.
 ## Save and Load data
 - Will check the data being loaded for errors
 
+## Target Audience
+- Will be mostly people between the ages of 18+
+- Will not have a technical background
+- Will not backup user data by themselves
+- Will not have experience debugging an application
+- Will want a simple interface
+- Want many tool tips and online help
+- Visual guidance
+- Will not have a lot of free time
+- Want no errors
