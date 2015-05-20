@@ -1,6 +1,12 @@
 Journal
 =======
 
+# 2015-05-20
+- Attempt to create GUI, did not get very far
+- Attempted GUI with wxWidgets.
+- Attempted to compile for windows. was successful until something broke and could not compile for windows again.
+- Will reset IDE settings
+
 # 2015-05-19
 - Create the User Data class
 - Docs

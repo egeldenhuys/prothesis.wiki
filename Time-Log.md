@@ -3,7 +3,9 @@ Time Log
 
 | Date       | Start | End   | Duration | Description          |
 | ---------- | ----- | ----- | -------- | -------------------- |
-| 2015-05-18 | 23:50 | 00:50 | 1:00 | Issues. docs. |
+| 2015-05-20 | 17:30 | 18:00 | 0:30 | Compile for windows |
+| 2015-05-20 | 16:40 | 17:17 | 0:36 | Research GUI |
+| 2015-05-19 | 23:50 | 00:50 | 1:00 | Issues. docs. |
 | 2015-05-19 | 16:12 | 18:00 | 1:46 | Create User Class |
 | 2015-05-18 | 16:13 | 17:31 | 1:17 | Classes Prototype |
 | 2015-05-18 | 14:07 | 14:55 | 0:48 | Modules doc. Docs.|
