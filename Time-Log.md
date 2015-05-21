@@ -3,7 +3,7 @@ Time Log
 
 | Date       | Start | End   | Duration | Description          |
 | ---------- | ----- | ----- | -------- | -------------------- |
-| 2015-05-21 | 16:30 |
+| 2015-05-21 | 16:30 | 18:00 | 1:40 | Save and Load functions |
 | 2015-05-20 | 17:30 | 18:00 | 0:30 | Compile for windows |
 | 2015-05-20 | 16:40 | 17:17 | 0:36 | Research GUI |
 | 2015-05-19 | 23:50 | 00:50 | 1:00 | Issues. docs. |
