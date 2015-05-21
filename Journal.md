@@ -2,6 +2,7 @@ Journal
 =======
 
 # 2015-05-21
+- Work on Save and Load functions
 
 # 2015-05-20
 - Attempt to create GUI, did not get very far
