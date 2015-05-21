@@ -1,6 +1,8 @@
 Journal
 =======
 
+# 2015-05-21
+
 # 2015-05-20
 - Attempt to create GUI, did not get very far
 - Attempted GUI with wxWidgets.
