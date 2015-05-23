@@ -1,6 +1,15 @@
 Journal
 =======
 
+# 2015-05-23
+- Finish load and save functions
+- Finish functions to test load and save functionality
+- Moved User class to its own file
+- Integrated headers into project
+
+# 2015-05-22
+- Issues
+
 # 2015-05-21
 - Work on Save and Load functions
 
