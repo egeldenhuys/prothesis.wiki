@@ -3,6 +3,10 @@ Time Log
 
 | Date       | Start | End   | Duration | Description          |
 | ---------- | ----- | ----- | -------- | -------------------- |
+| 2015-05-23 | 
+| 2015-05-23 | 18:00 | 18:30 | 0:30 | Finish load and save functions + testing |
+| 2015-05-23 | 12:10 | 13:40 | 1:00 | Load and Save. Testing. |
+| 2015-05-23 | 11:15 | 11:46 | 0:30 | Load and save functions |
 | 2015-05-21 | 16:30 | 18:30 | 2:00 | Save and Load functions |
 | 2015-05-20 | 17:30 | 18:00 | 0:30 | Compile for windows |
 | 2015-05-20 | 16:40 | 17:17 | 0:36 | Research GUI |
