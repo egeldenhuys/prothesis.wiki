@@ -1,6 +1,10 @@
 Journal
 =======
 
+# 2015-05-26
+- Work on data encoding
+- Some data load validation
+
 # 2015-05-23
 - Finish load and save functions
 - Finish functions to test load and save functionality
