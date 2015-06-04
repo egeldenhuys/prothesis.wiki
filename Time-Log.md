@@ -4,6 +4,7 @@ Time Log
 | Date       | Start | End   | Duration | Description          |
 | ---------- | ----- | ----- | -------- | -------------------- |
 | . | . | . | . | . |
+| 2015-06-04 | 19:00 | 21:00 | 2:00 | Finish save and load, encoding, unit tests |
 | 2015-05-26 | 17:30 | 18:30 | 1:00 | Encode data, data load check |
 | 2015-05-23 | 18:00 | 18:30 | 0:30 | Finish load and save functions + testing |
 | 2015-05-23 | 12:10 | 13:40 | 1:00 | Load and Save. Testing. |
