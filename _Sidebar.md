@@ -4,6 +4,7 @@
 - **Documentation**
  - [Original GUI](original-gui)
  - [Requested GUI Changes](requested-changes)
+ - [Strength Descriptions](strength-descriptions)
  - [Modules](modules)
  - [Algorithms](algorithms)
  - [Requirements](requirements)
