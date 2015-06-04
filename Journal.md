@@ -5,6 +5,7 @@ Journal
 - Finish save and load functions
 - Finish encode and decode functions
 - Finish unit tests for save and load functions
+- Upload proposed GUI changes images
 
 # 2015-05-26
 - Work on data encoding
