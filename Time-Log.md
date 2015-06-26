@@ -4,7 +4,7 @@ Time Log
 | Date       | Start | End   | Duration | Description          |
 | ---------- | ----- | ----- | -------- | -------------------- |
 | . | . | . | . | . |
-| 2015-06-26 | . | . | . | Create Qt GUI prototype |
+| 2015-06-26 | 16:30 | 17:00 | 0:30 | Create Qt GUI prototype |
 | 2015-06-04 | 21:30 | 22:30 | 1:00 | Upload requested GUI changes |
 | 2015-06-04 | 19:00 | 21:00 | 2:00 | Finish save and load, encoding, unit tests |
 | 2015-05-26 | 17:30 | 18:30 | 1:00 | Encode data, data load check |
@@ -13,10 +13,10 @@ Time Log
 | 2015-05-23 | 11:15 | 11:46 | 0:30 | Load and save functions |
 | 2015-05-21 | 16:30 | 18:30 | 2:00 | Save and Load functions |
 | 2015-05-20 | 17:30 | 18:00 | 0:30 | Compile for windows |
-| 2015-05-20 | 16:40 | 17:17 | 0:36 | Research GUI |
+| 2015-05-20 | 16:30 | 17:00 | 0:30 | Research GUI |
 | 2015-05-19 | 23:50 | 00:50 | 1:00 | Issues. docs. |
-| 2015-05-19 | 16:12 | 18:00 | 1:46 | Create User Class |
-| 2015-05-18 | 16:13 | 17:31 | 1:17 | Classes Prototype |
+| 2015-05-19 | 16:00 | 19:00 | 2:00 | Create User Class |
+| 2015-05-18 | 16:00 | 17:30 | 1:17 | Classes Prototype |
 | 2015-05-18 | 14:07 | 14:55 | 0:48 | Modules doc. Docs.|
 | 2015-05-17 | 14:02 | 16:12 | 2:07 | Issues. Some documentation. Classes and Objects prototypes  |
 | 2015-05-16 | 22:30 | 23:30 | 1:00 | Release v0.0.0 - Original. Upload original GUI |
