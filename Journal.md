@@ -4,7 +4,7 @@ Journal
 # 2015-06-36
 - Installed Qt 5.4.2
 - Installed OpenGL libraries for Qt to work (Instructions on Qt wiki - Installing Qt for Ubuntu)
-- Will create GUI prototype
+- started work on GUI prototype
 
 # 2015-06-04
 - Finish save and load functions
