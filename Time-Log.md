@@ -4,6 +4,7 @@ Time Log
 | Date       | Start | End   | Duration | Description          |
 | ---------- | ----- | ----- | -------- | -------------------- |
 | . | . | . | . | . |
+| 2015-06-26 | . | . | . | Create Qt GUI prototype |
 | 2015-06-04 | 21:30 | 22:30 | 1:00 | Upload requested GUI changes |
 | 2015-06-04 | 19:00 | 21:00 | 2:00 | Finish save and load, encoding, unit tests |
 | 2015-05-26 | 17:30 | 18:30 | 1:00 | Encode data, data load check |
