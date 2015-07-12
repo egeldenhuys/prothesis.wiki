@@ -5,6 +5,7 @@ Time Log
 | ---------- | ----- | ----- | -------- | -------------------- |
 | . | . | . | . | . |
 | 2015-07-12 |
+| 2015-07-12 | 19:30 | 22:00 | 2:30 | Create GUI front end |
 | 2015-06-26 | 16:30 | 17:00 | 0:30 | Create Qt GUI prototype |
 | 2015-06-04 | 21:30 | 22:30 | 1:00 | Upload requested GUI changes |
 | 2015-06-04 | 19:00 | 21:00 | 2:00 | Finish save and load, encoding, unit tests |
