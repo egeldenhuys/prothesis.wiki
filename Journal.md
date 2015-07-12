@@ -6,6 +6,7 @@ Journal
 - Prototype integrates the load and save function. This is the most important part
 of the application.
 - Now working on recreating the original GUI and adding functionality and stubs
+- Finished creating GUI front end. Analysis page will be done later with the coding.
 
 # 2015-06-36
 - Installed Qt 5.4.2
