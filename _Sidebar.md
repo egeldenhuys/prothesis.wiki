@@ -3,7 +3,7 @@
 - [Time Log](time-log)
 - **Documentation**
  - [Original GUI](original-gui)
- - [Requested GUI Changes](requested-changes)
+ - [Requested GUI Changes](Requested-GUI-Changes)
  - [Strength Descriptions](strength-descriptions)
  - [Modules](modules)
  - [Algorithms](algorithms)
