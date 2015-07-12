@@ -1,5 +1,5 @@
 | Strength Potential | Main Objective |
-| ------------------ + -------------- +
+| ------------------ | -------------- |
 Ideate | Ideate new ways to solve problems.
 Believe | Believe and doing the 'right thing'.
 Significant | Get Recognition and be in front of others.
