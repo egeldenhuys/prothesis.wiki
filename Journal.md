@@ -1,6 +1,12 @@
 Journal
 =======
 
+# 2015-07-12
+- Commit GUI prototype
+- Prototype integrates the load and save function. This is the most important part
+of the application.
+- Now working on recreating the original GUI and adding functionality and stubs
+
 # 2015-06-36
 - Installed Qt 5.4.2
 - Installed OpenGL libraries for Qt to work (Instructions on Qt wiki - Installing Qt for Ubuntu)
