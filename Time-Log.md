@@ -4,7 +4,7 @@ Time Log
 | Date       | Start | End   | Duration | Description          |
 | ---------- | ----- | ----- | -------- | -------------------- |
 | . | . | . | . | . |
-| 2015-08-01 | 18:25 | . | . | . |
+| 2015-08-01 | 18:25 | 19:42 | 0:00 | GUI load ans save functions |
 | 2015-08-01 | 17:20 | 17:50 | 0:00 | GUI Load and Save |
 | 2015-07-12 | 19:30 | 22:00 | 2:30 | Create GUI front end |
 | 2015-06-26 | 16:30 | 17:00 | 0:30 | Create Qt GUI prototype |
