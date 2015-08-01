@@ -2,7 +2,7 @@ Development Log
 ===============
 
 # 2015-08-01
-- Working on GUI again
+- Working on GUI Loading and Saving
 - Failed to compile static libraries on linux
 - Will have to package the components with the USB
 
