@@ -1,5 +1,10 @@
-Journal
-=======
+Development Log
+===============
+
+# 2015-08-01
+- Working on GUI again
+- Failed to compile static libraries on linux
+- Will have to package the components with the USB
 
 # 2015-07-12
 - Commit GUI prototype
