@@ -1,5 +1,5 @@
 - [Home](home)
-- [Journal](journal)
+- [Development Log](Development-Log)
 - [Time Log](time-log)
 - **Documentation**
  - [Original GUI](original-gui)
