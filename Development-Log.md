@@ -1,6 +1,9 @@
 Development Log
 ===============
 
+# 2015-08-02
+- Work on GUI Load, Display and Save
+
 # 2015-08-01
 - Working on GUI Loading and Saving
 - Failed to compile static libraries on linux
