@@ -3,6 +3,10 @@ Development Log
 
 # 2015-08-02
 - Work on GUI Load, Display and Save
+- Add Function headers for GUI
+- Finish Name and Surname
+- Finish MBTI
+- Finish Life keys
 
 # 2015-08-01
 - Working on GUI Loading and Saving
