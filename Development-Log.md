@@ -1,6 +1,8 @@
 Development Log
 ===============
 
+# 2015-08-03
+- Add interests to User class
 # 2015-08-02
 - Work on GUI Load, Display and Save
 - Add Function headers for GUI
