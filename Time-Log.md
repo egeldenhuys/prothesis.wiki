@@ -4,7 +4,7 @@ Time Log
 | Date       | Start | End   | Duration | Description          |
 | ---------- | ----- | ----- | -------- | -------------------- |
 | . | . | . | . | . |
-| 2015-08-03 | 16:25 |
+| 2015-08-03 | 16:25 | 17:11 | ?:?? | Add Interests to User class
 | 2015-08-02 | 09:40 | 10:15 | ?:?? | MBTI Load and Save |
 | 2015-08-01 | 18:25 | 19:42 | ?:?? | GUI load and save functions |
 | 2015-08-01 | 17:20 | 17:50 | ?:?? | GUI Load and Save |
