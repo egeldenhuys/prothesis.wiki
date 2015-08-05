@@ -1,8 +1,13 @@
 Development Log
 ===============
 
+# 2015-08-05
+- Continue adding interests to use class and fixing bugs.
+
 # 2015-08-03
 - Add interests to User class
+- Bug where data is no longer loaded correctly, struggle to fix it
+
 # 2015-08-02
 - Work on GUI Load, Display and Save
 - Add Function headers for GUI
