@@ -3,6 +3,9 @@ Development Log
 
 # 2015-08-05
 - Continue adding interests to use class and fixing bugs.
+- Discovered The LifeKeys were not being saved to file.
+- The Check failed because the vars were not initialized and were trying
+to access
 
 # 2015-08-03
 - Add interests to User class
