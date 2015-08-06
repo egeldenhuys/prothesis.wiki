@@ -1,6 +1,10 @@
 Development Log
 ===============
 
+# 2015-08-06
+- Continue adding interests to class and GUI
+- Fixed bug where data not saved and load successfully
+
 # 2015-08-05
 - Continue adding interests to use class and fixing bugs.
 - Discovered The LifeKeys were not being saved to file.
