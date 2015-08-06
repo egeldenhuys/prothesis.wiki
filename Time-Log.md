@@ -4,6 +4,7 @@ Time Log
 | Date       | Start | End   | Duration | Description          |
 | ---------- | ----- | ----- | -------- | -------------------- |
 | . | . | . | . | . |
+| 2015-08-06 | 22:00 | 22:50 | ?:?? | Add interests to use class and GUI. Fix bugs |
 | 2015-08-05 | 17:27 | 18:52 | ?:?? | Fix bug |
 | 2015-08-03 | 16:25 | 17:11 | ?:?? | Add Interests to User class |
 | 2015-08-02 | 09:40 | 10:15 | ?:?? | MBTI Load and Save |
