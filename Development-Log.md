@@ -1,6 +1,9 @@
 Development Log
 ===============
 
+# 2015-08-09
+- Add Interests and Sub Interests to GUI
+
 # 2015-08-06
 - Continue adding interests to class and GUI
 - Fixed bug where data not saved and load successfully
