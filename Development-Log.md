@@ -1,6 +1,9 @@
 Development Log
 ===============
 
+# 2015-08-23
+- Working on accessing the check boxes from the layout
+
 # 2015-08-09
 - Add Interests and Sub Interests to GUI
 
