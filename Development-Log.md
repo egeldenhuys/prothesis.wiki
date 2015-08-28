@@ -1,6 +1,9 @@
 Development Log
 ===============
 
+# 2015-08-28
+- Work on manually adding the check boxes to an array
+
 # 2015-08-23
 - Working on accessing the check boxes from the layout
 
