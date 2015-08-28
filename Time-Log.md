@@ -4,7 +4,8 @@ Time Log
 | Date       | Start | End   | Duration | Description          |
 | ---------- | ----- | ----- | -------- | -------------------- |
 | . | . | . | . | . |
-| 2015-08-28 | 15:10 |
+| 2015-08-28 | 15:25 |
+| 2015-08-28 | 15:10 | 15:25 | ???? | Add Skills to GUI |
 | 2015-08-28 | 14:00 | 15:10 | ???? | Add Roles to GUI |
 | 2015-08-23 | 11:00 | 12:30 | 1:30 | Work on GUI Roles and setup Dev env |
 | 2015-08-09 | 22:00 | 23:50 | ?:?? | Add Interests, Sub Interests to GUI |
