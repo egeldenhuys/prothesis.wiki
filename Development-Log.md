@@ -1,6 +1,9 @@
 Development Log
 ===============
 
+# 2015-09-02
+- Work on GUI
+
 # 2015-08-28
 - Work on manually adding the check boxes to an array
 - Finished adding Roles to GUI
