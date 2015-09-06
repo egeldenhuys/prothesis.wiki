@@ -1,6 +1,9 @@
 Development Log
 ===============
 
+# 2015-09-06
+- GUI
+
 # 2015-09-02
 - Work on GUI
 
