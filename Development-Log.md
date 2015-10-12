@@ -1,6 +1,9 @@
 Development Log
 ===============
 
+# 2015-10-12
+- Working on Analysis page.
+
 # 2015-10-11
 - Worked on Analysis page. Had troubles with button background colours. Looking at stylesheets now
 
