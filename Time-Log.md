@@ -4,7 +4,7 @@ Time Log
 | Date       | Start | End   | Duration | Description          |
 | ---------- | ----- | ----- | -------- | -------------------- |
 | . | . | . | . | . |
-| 2015-10-15 | 17:40 |
+| 2015-10-15 | 17:40 | 18:10 | ???? | Documentation for dynamic button list |
 | 2015-10-15 | 16:15 | 17:20 | ???? | Work on dynamic list buttons |
 | 2015-10-14 | 16:00 | 17:30 | 1:30 | Add MBTI to Analysis Page |
 | 2015-10-12 | 14:00 | 16:00 | 2:00 | Analysis page |
