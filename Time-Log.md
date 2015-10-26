@@ -4,6 +4,7 @@ Time Log
 | Date       | Start | End   | Duration | Description          |
 | ---------- | ----- | ----- | -------- | -------------------- |
 | . | . | . | . | . |
+| 2015-10-26 | 18:00 |
 | 2015-10-21 | 18:30 | 19:00 | ???? | Button List Class |
 | 2015-10-21 | 14:30 | 16:00 | ???? | Button List |
 | 2015-10-15 | 17:40 | 18:10 | ???? | Documentation for dynamic button list |
