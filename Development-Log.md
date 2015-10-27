@@ -1,6 +1,9 @@
 Development Log
 ===============
 
+# 2015-10-27
+Working on slots and signals
+
 # 2015-10-21
 - Work on button list
 
