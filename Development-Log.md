@@ -1,6 +1,10 @@
 Development Log
 ===============
 
+# 2015-11-23
+- Working on creating an object to handle the button list. When the user checks a box it should create a button and link it to a slot. When button is pressed it's colour is changed to the current colour.
+- Had trouble with getting slots to work from the Button List class so now writing a wrapper in the MainWindow class.
+
 # 2015-10-27
 Working on slots and signals
 
