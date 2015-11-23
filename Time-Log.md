@@ -1,33 +1,37 @@
 Time Log
 ========
 
+Format: [HH]:MM
+
 | Date       | Start | End   | Duration | Description          |
 | ---------- | ----- | ----- | -------- | -------------------- |
+| Total Time | 42:50 |
 | . | . | . | . | . |
-| 2015-10-28 | 16:30 | 17:00 |
-| 2015-10-27 | 13:30 | 14:30 |
-| 2015-10-26 | 18:00 | 19:00 |
-| 2015-10-21 | 18:30 | 19:00 | ???? | Button List Class |
-| 2015-10-21 | 14:30 | 16:00 | ???? | Button List |
-| 2015-10-15 | 17:40 | 18:10 | ???? | Documentation for dynamic button list |
-| 2015-10-15 | 16:15 | 17:20 | ???? | Work on dynamic list buttons |
+| 2015-11-23 | 14:30 |
+| 2015-10-28 | 16:30 | 17:00 | 0:30 | Button List Class |
+| 2015-10-27 | 13:30 | 14:30 | 1:00 | Button List Class |
+| 2015-10-26 | 18:00 | 19:00 | 1:00 | Button List Class |
+| 2015-10-21 | 18:30 | 19:00 | 0:30 | Button List Class |
+| 2015-10-21 | 14:30 | 16:00 | 1:30 | Button List |
+| 2015-10-15 | 17:30 | 18:00 | 0:30 | Documentation for dynamic button list |
+| 2015-10-15 | 16:00 | 17:00 | 1:00 | Work on dynamic list buttons |
 | 2015-10-14 | 16:00 | 17:30 | 1:30 | Add MBTI to Analysis Page |
 | 2015-10-12 | 14:00 | 16:00 | 2:00 | Analysis page |
-| 2015-09-07 | 19:00 | 19:45 | ???? | GUI |
-| 2015-09-06 | 21:30 | 22:00 | ???? | GUI |
-| 2015-09-06 | 20:00 | 20:30 | ???? | GUI |
-| 2015-09-02 | 17:30 | 18:30 | ???? | Work on GUI |
-| 2015-08-28 | 15:25 | 15:45 | ???? | Work on GUI |
-| 2015-08-28 | 15:10 | 15:25 | ???? | Add Skills to GUI |
-| 2015-08-28 | 14:00 | 15:10 | ???? | Add Roles to GUI |
+| 2015-09-07 | 19:00 | 19:45 | 0:45 | GUI |
+| 2015-09-06 | 21:30 | 22:00 | 0:30 | GUI |
+| 2015-09-06 | 20:00 | 20:30 | 0:30 | GUI |
+| 2015-09-02 | 17:30 | 18:30 | 1:00 | Work on GUI |
+| 2015-08-28 | 15:25 | 15:45 | 0:20 | Work on GUI |
+| 2015-08-28 | 15:10 | 15:25 | 0:15 | Add Skills to GUI |
+| 2015-08-28 | 14:00 | 15:10 | 1:10 | Add Roles to GUI |
 | 2015-08-23 | 11:00 | 12:30 | 1:30 | Work on GUI Roles and setup Dev env |
-| 2015-08-09 | 22:00 | 23:50 | ?:?? | Add Interests, Sub Interests to GUI |
-| 2015-08-06 | 22:00 | 22:50 | ?:?? | Add interests to use class and GUI. Fix bugs |
-| 2015-08-05 | 17:27 | 18:52 | ?:?? | Fix bug |
-| 2015-08-03 | 16:25 | 17:11 | ?:?? | Add Interests to User class |
-| 2015-08-02 | 09:40 | 10:15 | ?:?? | MBTI Load and Save |
-| 2015-08-01 | 18:25 | 19:42 | ?:?? | GUI load and save functions |
-| 2015-08-01 | 17:20 | 17:50 | ?:?? | GUI Load and Save |
+| 2015-08-09 | 22:00 | 23:50 | 0:50 | Add Interests, Sub Interests to GUI |
+| 2015-08-06 | 22:00 | 22:50 | 0:50 | Add interests to use class and GUI. Fix bugs |
+| 2015-08-05 | 17:30 | 19:00 | 1:30 | Fix bug |
+| 2015-08-03 | 16:00 | 17:00 | 1:00 | Add Interests to User class |
+| 2015-08-02 | 09:30 | 10:00 | 0:30 | MBTI Load and Save |
+| 2015-08-01 | 18:30 | 19:50 | 1:20 | GUI load and save functions |
+| 2015-08-01 | 17:20 | 17:50 | 0:30 | GUI Load and Save |
 | 2015-07-12 | 19:30 | 22:00 | 2:30 | Create GUI front end |
 | 2015-06-26 | 16:30 | 17:00 | 0:30 | Create Qt GUI prototype |
 | 2015-06-04 | 21:30 | 22:30 | 1:00 | Upload requested GUI changes |
@@ -35,7 +39,7 @@ Time Log
 | 2015-05-26 | 17:30 | 18:30 | 1:00 | Encode data, data load check |
 | 2015-05-23 | 18:00 | 18:30 | 0:30 | Finish load and save functions + testing |
 | 2015-05-23 | 12:10 | 13:40 | 1:00 | Load and Save. Testing. |
-| 2015-05-23 | 11:15 | 11:46 | 0:30 | Load and save functions |
+| 2015-05-23 | 11:00 | 11:30 | 0:30 | Load and save functions |
 | 2015-05-21 | 16:30 | 18:30 | 2:00 | Save and Load functions |
 | 2015-05-20 | 17:30 | 18:00 | 0:30 | Compile for windows |
 | 2015-05-20 | 16:30 | 17:00 | 0:30 | Research GUI |
