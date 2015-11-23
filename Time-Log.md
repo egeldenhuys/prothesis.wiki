@@ -5,9 +5,9 @@ Format: [HH]:MM
 
 | Date       | Start | End   | Duration | Description          |
 | ---------- | ----- | ----- | -------- | -------------------- |
-| Total Time | 42:50 |
+| Total Time | 43:30 |
 | . | . | . | . | . |
-| 2015-11-23 | 14:30 |
+| 2015-11-23 | 14:30 | 15:00 | 0:30 | Button list Class |
 | 2015-10-28 | 16:30 | 17:00 | 0:30 | Button List Class |
 | 2015-10-27 | 13:30 | 14:30 | 1:00 | Button List Class |
 | 2015-10-26 | 18:00 | 19:00 | 1:00 | Button List Class |
@@ -30,7 +30,7 @@ Format: [HH]:MM
 | 2015-08-05 | 17:30 | 19:00 | 1:30 | Fix bug |
 | 2015-08-03 | 16:00 | 17:00 | 1:00 | Add Interests to User class |
 | 2015-08-02 | 09:30 | 10:00 | 0:30 | MBTI Load and Save |
-| 2015-08-01 | 18:30 | 19:50 | 1:20 | GUI load and save functions |
+| 2015-08-01 | 18:30 | 20:00 | 1:30 | GUI load and save functions |
 | 2015-08-01 | 17:20 | 17:50 | 0:30 | GUI Load and Save |
 | 2015-07-12 | 19:30 | 22:00 | 2:30 | Create GUI front end |
 | 2015-06-26 | 16:30 | 17:00 | 0:30 | Create Qt GUI prototype |
