@@ -3,12 +3,12 @@ Time Log
 
 **Format:** [HH]:MM
 
-Total Time : 44:00
+Total Time : 44:30
 
 | Date       | Start | End   | Duration | Description          |
 | ---------- | ----- | ----- | -------- | -------------------- |
 | . | . | . | . | . |
-| 2015-11-24 | 12:40 |
+| 2015-11-24 | 12:30 | 13:00 | 0:30 | Button Lists |
 | 2015-11-23 | 15:30 | 16:00 | 0:30 | Button lists |
 | 2015-11-23 | 14:30 | 15:00 | 0:30 | Button list Class |
 | 2015-10-28 | 16:30 | 17:00 | 0:30 | Button List Class |
