@@ -3,11 +3,10 @@ Time Log
 
 **Format:** [HH]:MM
 
-Total Time : 44:30 (OLD)
-
 | Date       | Start | End   | Duration | Description          |
 | ---------- | ----- | ----- | -------- | -------------------- |
 | . | . | . | . | . |
+| 2016-02-22 | 14:00 | 18:00 | 4:00 | Deploy on Windows, Button List colours |
 | 2016-01-19 | 22:00 | 23:00 | 1:00 | DataManager Class |
 | 2016-01-19 | 17:00 | 19:30 | 2:30 | ColouredButton class|
 | 2015-11-24 | 12:30 | 13:00 | 0:30 | Button Lists |
