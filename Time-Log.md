@@ -6,6 +6,7 @@ Time Log
 | Date       | Start | End   | Duration | Description          |
 | ---------- | ----- | ----- | -------- | -------------------- |
 | . | . | . | . | . |
+| 2016-02-24 | 11:30 |
 | 2016-02-22 | 19:00 | 21:00 | 2:00 | GUI improvements |
 | 2016-02-22 | 18:00 | 19:00 | 1:00 | Button Lists |
 | 2016-02-22 | 14:00 | 18:00 | 4:00 | Deploy on Windows, Button List colours |
