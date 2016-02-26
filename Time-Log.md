@@ -4,6 +4,7 @@ Time Log
 Total Hours: 73
 
 **Format:** [HH]:MM
+
 | Date       | Start | End   | Duration | Description          |
 | ---------- | ----- | ----- | -------- | -------------------- |
 | . | . | . | . | . |
