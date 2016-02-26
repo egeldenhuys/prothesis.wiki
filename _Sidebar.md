@@ -10,6 +10,3 @@
  - [Requirements](requirements)
 - **Code Docs**
  - [varNames](varnames)
-- **Stubs**
- - [Gantt Chart](gantt-chart)
- - [GUI](gui)
