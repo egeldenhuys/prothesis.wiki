@@ -6,7 +6,7 @@ Time Log
 | Date       | Start | End   | Duration | Description          |
 | ---------- | ----- | ----- | -------- | -------------------- |
 | . | . | . | . | . |
-| 2016-02-27 | 00:00 |
+| 2016-02-27 | 00:00 | 01:30 | 1:30 | Release |
 | 2016-02-26 | 16:00 | 00:00 | 8:00 | LinkedCheckBox , Deploy|
 | 2016-02-24 | 21:00 | 00:00 | 3:00 | Limit user input, chain links |
 | 2016-02-24 | 16:00 | 17:00 | 1:00 | Limit user Input, Inheritance |
