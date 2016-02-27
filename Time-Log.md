@@ -1,13 +1,14 @@
 Time Log
 ========
 
-Total Hours: 73
+Total Hours: 74
 
 **Format:** [HH]:MM
 
 | Date       | Start | End   | Duration | Description          |
 | ---------- | ----- | ----- | -------- | -------------------- |
 | . | . | . | . | . |
+| 2016-02-27 | 10:00 | 11:15 | 1:15 | Scroll bars |
 | 2016-02-27 | 00:00 | 01:30 | 1:30 | Release |
 | 2016-02-26 | 16:00 | 00:00 | 8:00 | LinkedCheckBox , Deploy|
 | 2016-02-24 | 21:00 | 00:00 | 3:00 | Limit user input, chain links |
